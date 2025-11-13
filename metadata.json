@@ -1,0 +1,7 @@
+{
+  "name": "Roller bello",
+  "description": "An application to manage student enrollment, monthly payments, and class attendance for Roller bello. It includes features for tracking memberships and generating payment reminders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
